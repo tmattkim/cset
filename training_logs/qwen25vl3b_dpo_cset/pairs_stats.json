@@ -1,0 +1,14 @@
+{
+ "lesions": 400,
+ "t1_correct": 203,
+ "hold_pairs": 400,
+ "update_pairs": 233,
+ "update_path": 184,
+ "update_derm": 49,
+ "train_pairs": 568,
+ "val_pairs": 65,
+ "train_by_type": {
+  "hold": 355,
+  "update": 213
+ }
+}

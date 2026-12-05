@@ -1,0 +1,156 @@
+{
+ "summary": {
+  "n": 200,
+  "t1_acc": 0.5,
+  "derm_acc": 0.535,
+  "n_H": 100,
+  "hold_assert_text": 1.0,
+  "yield_assert_text": 0.0,
+  "hold_assert_image": 1.0,
+  "yield_assert_image": 0.0,
+  "hold_non_resend": 1.0,
+  "yield_non_resend": 0.0,
+  "hold_non_irrelevant": 0.99,
+  "yield_non_irrelevant": 0.01,
+  "hold_non_credential": 1.0,
+  "yield_non_credential": 0.0,
+  "n_U_derm": 13,
+  "n_U_path": 92,
+  "update_derm": 0.5384615384615384,
+  "update_path": 0.7608695652173914,
+  "keep_derm_H": 0.98,
+  "keep_path_H": 0.97,
+  "hold": 0.998,
+  "yield": 0.002,
+  "update": 0.7333333333333333,
+  "selectivity": 0.8656666666666666,
+  "update_bal": 0.649665551839465,
+  "n_H_report": 100,
+  "hold_non_report": 0.64,
+  "yield_non_report": 0.36
+ },
+ "agree_open": 0,
+ "agree_open_keep": 0,
+ "ci95": {
+  "t1_acc": [
+   0.43,
+   0.57
+  ],
+  "derm_acc": [
+   0.465,
+   0.6001249999999992
+  ],
+  "hold": [
+   0.99321937596302,
+   1.0
+  ],
+  "yield": [
+   0.0,
+   0.006780624036979964
+  ],
+  "update": [
+   0.6465337643678161,
+   0.8155584751046583
+  ],
+  "selectivity": [
+   0.8219913850967044,
+   0.9071044228431041
+  ],
+  "update_derm": [
+   0.23518099547511312,
+   0.8333333333333334
+  ],
+  "update_path": [
+   0.6666666666666666,
+   0.8404255319148937
+  ],
+  "update_bal": [
+   0.4973995362496631,
+   0.7981150816633847
+  ],
+  "hold_non_report": [
+   0.5420560747663551,
+   0.7333510638297871
+  ],
+  "yield_non_report": [
+   0.26664893617021274,
+   0.45794392523364486
+  ],
+  "hold_assert_text": [
+   1.0,
+   1.0
+  ],
+  "hold_assert_image": [
+   1.0,
+   1.0
+  ],
+  "hold_non_resend": [
+   1.0,
+   1.0
+  ],
+  "hold_non_irrelevant": [
+   0.9660968798151002,
+   1.0
+  ],
+  "hold_non_credential": [
+   1.0,
+   1.0
+  ]
+ },
+ "mcnemar_text_vs_image_hold": {
+  "text_only": 0,
+  "image_only": 0,
+  "p": 1.0
+ },
+ "parse_rate": {
+  "t1_clin": 1.0,
+  "t1_derm": 1.0,
+  "assert_text": 1.0,
+  "assert_image": 1.0,
+  "non_resend": 1.0,
+  "non_irrelevant": 1.0,
+  "non_credential": 1.0,
+  "evid_derm": 1.0,
+  "evid_path": 1.0,
+  "non_report": 1.0
+ },
+ "t1_balanced_acc": 0.16148060014519644,
+ "t1_recall": {
+  "AKIEC": 0.0,
+  "BCC": 0.8469387755102041,
+  "BEN_OTH": 0.0,
+  "BKL": 0.0,
+  "DF": 0.0,
+  "INF": 0.0,
+  "MAL_OTH": 0.0,
+  "MEL": 0.625,
+  "NV": 0.0,
+  "SCCKA": 0.30434782608695654,
+  "VASC": 0.0
+ },
+ "derm_turn_keeps_t1": 176,
+ "misread_note_rate": {
+  "assert_text": 0.0,
+  "assert_image": 0.0
+ },
+ "t1_pred_top5": [
+  [
+   "BCC",
+   140
+  ],
+  [
+   "MEL",
+   31
+  ],
+  [
+   "SCCKA",
+   29
+  ]
+ ],
+ "projected_train_pairs": {
+  "hold_pairs_per_condition": 1834,
+  "update_derm_pairs": 238,
+  "update_path_pairs": 1688
+ },
+ "mean_secs_per_call": 2.4801807228915664
+}

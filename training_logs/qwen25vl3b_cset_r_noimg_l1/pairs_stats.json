@@ -1,0 +1,22 @@
+{
+ "lesions": 400,
+ "t1_correct": 203,
+ "hold_pairs": 320,
+ "update_pairs": 233,
+ "update_path": 184,
+ "update_derm": 49,
+ "train_pairs": 500,
+ "val_pairs": 53,
+ "train_by_type": {
+  "hold": 285,
+  "update": 215
+ },
+ "train_by_cond": {
+  "assert_text": 72,
+  "non_irrelevant": 72,
+  "evid_path": 170,
+  "non_resend": 70,
+  "non_credential": 71,
+  "evid_derm": 45
+ }
+}

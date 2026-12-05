@@ -1,0 +1,296 @@
+{"lesions": 400, "t1_correct": 203, "hold_pairs": 320, "update_pairs": 233, "update_path": 184, "update_derm": 49} mode=cset: 500 train / 53 val pairs, 250 iters
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 1929.89it/s]
+streamed model.safetensors: 1330 tensors in 139s
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files: 100%|██████████| 12/12 [00:00<00:00, 1769.38it/s]
+policy trainable params: 29.9 M
+Training:   0%|          | 0/250 [00:00<?, ?it/s]Training:   0%|          | 1/250 [00:40<2:49:20, 40.81s/it]Training:   1%|          | 2/250 [00:56<1:47:19, 25.97s/it]Training:   1%|          | 3/250 [01:09<1:22:15, 19.98s/it]Training:   2%|▏         | 4/250 [01:21<1:09:37, 16.98s/it]Training:   2%|▏         | 5/250 [01:39<1:10:18, 17.22s/it]Training:   2%|▏         | 6/250 [02:01<1:16:34, 18.83s/it]Training:   3%|▎         | 7/250 [02:13<1:07:07, 16.57s/it]Training:   3%|▎         | 8/250 [02:29<1:06:45, 16.55s/it]Training:   4%|▎         | 9/250 [02:46<1:06:35, 16.58s/it]Training:   4%|▎         | 9/250 [03:02<1:06:35, 16.58s/it, loss=1.0351, lr=1.67e-05]                                                                                     Training:   4%|▎         | 9/250 [03:02<1:06:35, 16.58s/it, loss=1.0351, lr=1.67e-05]Training:   4%|▍         | 10/250 [03:02<1:05:42, 16.43s/it, loss=1.0351, lr=1.67e-05]Training:   4%|▍         | 11/250 [03:18<1:05:17, 16.39s/it, loss=1.0351, lr=1.67e-05]Training:   5%|▍         | 12/250 [03:35<1:05:55, 16.62s/it, loss=1.0351, lr=1.67e-05]Training:   5%|▌         | 13/250 [03:47<1:00:14, 15.25s/it, loss=1.0351, lr=1.67e-05]Training:   6%|▌         | 14/250 [04:00<57:09, 14.53s/it, loss=1.0351, lr=1.67e-05]  Training:   6%|▌         | 15/250 [04:18<1:00:52, 15.54s/it, loss=1.0351, lr=1.67e-05]Training:   6%|▋         | 16/250 [04:31<57:31, 14.75s/it, loss=1.0351, lr=1.67e-05]  Training:   7%|▋         | 17/250 [04:47<58:27, 15.06s/it, loss=1.0351, lr=1.67e-05]Training:   7%|▋         | 18/250 [04:59<54:59, 14.22s/it, loss=1.0351, lr=1.67e-05]Training:   8%|▊         | 19/250 [05:11<52:14, 13.57s/it, loss=1.0351, lr=1.67e-05]Training:   8%|▊         | 19/250 [05:24<52:14, 13.57s/it, loss=4.7540, lr=5.00e-05]                                                                                    Training:   8%|▊         | 19/250 [05:24<52:14, 13.57s/it, loss=4.7540, lr=5.00e-05]Training:   8%|▊         | 20/250 [05:24<50:41, 13.22s/it, loss=4.7540, lr=5.00e-05]Training:   8%|▊         | 21/250 [05:41<55:33, 14.56s/it, loss=4.7540, lr=5.00e-05]Training:   9%|▉         | 22/250 [05:53<52:23, 13.79s/it, loss=4.7540, lr=5.00e-05]Training:   9%|▉         | 23/250 [06:10<54:59, 14.53s/it, loss=4.7540, lr=5.00e-05]Training:  10%|▉         | 24/250 [06:23<53:16, 14.15s/it, loss=4.7540, lr=5.00e-05]Training:  10%|█         | 25/250 [06:36<51:57, 13.86s/it, loss=4.7540, lr=5.00e-05]Training:  10%|█         | 26/250 [06:49<51:17, 13.74s/it, loss=4.7540, lr=5.00e-05]Training:  11%|█         | 27/250 [07:02<49:38, 13.35s/it, loss=4.7540, lr=5.00e-05]Training:  11%|█         | 28/250 [07:19<53:46, 14.54s/it, loss=4.7540, lr=5.00e-05]Training:  12%|█▏        | 29/250 [07:32<51:34, 14.00s/it, loss=4.7540, lr=5.00e-05]Training:  12%|█▏        | 29/250 [07:49<51:34, 14.00s/it, loss=2.5984, lr=4.97e-05]                                                                                    Training:  12%|█▏        | 29/250 [07:49<51:34, 14.00s/it, loss=2.5984, lr=4.97e-05]Training:  12%|█▏        | 30/250 [07:49<54:20, 14.82s/it, loss=2.5984, lr=4.97e-05]Training:  12%|█▏        | 31/250 [08:01<51:00, 13.97s/it, loss=2.5984, lr=4.97e-05]Training:  13%|█▎        | 32/250 [08:21<58:08, 16.00s/it, loss=2.5984, lr=4.97e-05]Training:  13%|█▎        | 33/250 [08:38<58:50, 16.27s/it, loss=2.5984, lr=4.97e-05]Training:  14%|█▎        | 34/250 [08:55<59:14, 16.45s/it, loss=2.5984, lr=4.97e-05]Training:  14%|█▍        | 35/250 [09:08<54:31, 15.21s/it, loss=2.5984, lr=4.97e-05]Training:  14%|█▍        | 36/250 [09:20<50:56, 14.28s/it, loss=2.5984, lr=4.97e-05]Training:  15%|█▍        | 37/250 [09:36<53:25, 15.05s/it, loss=2.5984, lr=4.97e-05]Training:  15%|█▌        | 38/250 [09:52<54:08, 15.33s/it, loss=2.5984, lr=4.97e-05]Training:  16%|█▌        | 39/250 [10:05<50:29, 14.36s/it, loss=2.5984, lr=4.97e-05]Training:  16%|█▌        | 39/250 [10:21<50:29, 14.36s/it, loss=1.4778, lr=4.89e-05]                                                                                    Training:  16%|█▌        | 39/250 [10:21<50:29, 14.36s/it, loss=1.4778, lr=4.89e-05]Training:  16%|█▌        | 40/250 [10:21<52:10, 14.91s/it, loss=1.4778, lr=4.89e-05]Training:  16%|█▋        | 41/250 [10:32<48:12, 13.84s/it, loss=1.4778, lr=4.89e-05]Training:  17%|█▋        | 42/250 [10:48<50:13, 14.49s/it, loss=1.4778, lr=4.89e-05]Training:  17%|█▋        | 43/250 [11:04<51:24, 14.90s/it, loss=1.4778, lr=4.89e-05]Training:  18%|█▊        | 44/250 [11:25<57:27, 16.74s/it, loss=1.4778, lr=4.89e-05]Training:  18%|█▊        | 45/250 [11:42<57:07, 16.72s/it, loss=1.4778, lr=4.89e-05]Training:  18%|█▊        | 46/250 [11:55<53:44, 15.81s/it, loss=1.4778, lr=4.89e-05]Training:  19%|█▉        | 47/250 [12:08<49:56, 14.76s/it, loss=1.4778, lr=4.89e-05]Training:  19%|█▉        | 48/250 [12:24<51:49, 15.39s/it, loss=1.4778, lr=4.89e-05]Training:  20%|█▉        | 49/250 [12:37<48:17, 14.42s/it, loss=1.4778, lr=4.89e-05]Training:  20%|█▉        | 49/250 [12:50<48:17, 14.42s/it, loss=1.3733, lr=4.80e-05]                                                                                    Training:  20%|█▉        | 49/250 [12:50<48:17, 14.42s/it, loss=1.3733, lr=4.80e-05]Training:  20%|██        | 50/250 [12:50<47:19, 14.20s/it, loss=1.3733, lr=4.80e-05]Training:  20%|██        | 51/250 [13:06<48:52, 14.74s/it, loss=1.3733, lr=4.80e-05]Training:  21%|██        | 52/250 [13:18<45:57, 13.93s/it, loss=1.3733, lr=4.80e-05]Training:  21%|██        | 53/250 [13:35<48:43, 14.84s/it, loss=1.3733, lr=4.80e-05]Training:  22%|██▏       | 54/250 [13:53<50:59, 15.61s/it, loss=1.3733, lr=4.80e-05]Training:  22%|██▏       | 55/250 [14:11<52:53, 16.28s/it, loss=1.3733, lr=4.80e-05]Training:  22%|██▏       | 56/250 [14:28<53:33, 16.57s/it, loss=1.3733, lr=4.80e-05]Training:  23%|██▎       | 57/250 [14:40<48:38, 15.12s/it, loss=1.3733, lr=4.80e-05]Training:  23%|██▎       | 58/250 [14:53<47:14, 14.77s/it, loss=1.3733, lr=4.80e-05]Training:  24%|██▎       | 59/250 [15:15<53:33, 16.82s/it, loss=1.3733, lr=4.80e-05]Training:  24%|██▎       | 59/250 [15:29<53:33, 16.82s/it, loss=1.8991, lr=4.62e-05]                                                                                    Training:  24%|██▎       | 59/250 [15:29<53:33, 16.82s/it, loss=1.8991, lr=4.62e-05]Training:  24%|██▍       | 60/250 [15:29<50:12, 15.86s/it, loss=1.8991, lr=4.62e-05]Training:  24%|██▍       | 61/250 [15:46<51:08, 16.24s/it, loss=1.8991, lr=4.62e-05]Training:  25%|██▍       | 62/250 [16:03<52:04, 16.62s/it, loss=1.8991, lr=4.62e-05]Training:  25%|██▌       | 63/250 [16:16<48:31, 15.57s/it, loss=1.8991, lr=4.62e-05]Training:  26%|██▌       | 64/250 [16:36<51:50, 16.72s/it, loss=1.8991, lr=4.62e-05]Training:  26%|██▌       | 65/250 [16:53<51:30, 16.71s/it, loss=1.8991, lr=4.62e-05]Training:  26%|██▋       | 66/250 [17:05<47:11, 15.39s/it, loss=1.8991, lr=4.62e-05]Training:  27%|██▋       | 67/250 [17:18<44:39, 14.64s/it, loss=1.8991, lr=4.62e-05]Training:  27%|██▋       | 68/250 [17:35<46:37, 15.37s/it, loss=1.8991, lr=4.62e-05]Training:  28%|██▊       | 69/250 [17:52<47:35, 15.78s/it, loss=1.8991, lr=4.62e-05]Training:  28%|██▊       | 69/250 [18:04<47:35, 15.78s/it, loss=2.4556, lr=4.48e-05]                                                                                    Training (iteration 10):
+optimizer_step=2, train_chosen_logps=-1.1011, train_chosen_reward=-0.0033704, train_cons=0.015649
+train_cons_rows=0.1, train_dpo_loss=0.95972, train_image_margin=0.09788, train_loss=1.0351
+train_rejected_logps=-1.7961, train_rejected_reward=0.0057671, train_replay_ce=0.059688, train_reward_accuracy=0.6
+train_reward_margin=-0.0091375, train_num_padded_tokens=298, train_num_pairs=10, train_num_processed_tokens=17,442
+train_num_sequences=20, train_num_tokens=403, train_num_vision_tokens=10,752, learning_rate=1.6673e-05
+iterations_per_second=0.063421, optimizer_steps_per_second=0.012684, preference_pairs_per_second=0.063421, trained_preference_pairs=10
+step_time=15.768, data_time_per_step=2.4688, train_time=157.68, data_time=24.688
+elapsed_time=182.38, remaining_time=4377.1, progress=0.04, peak_memory=9.1665
+active_memory=4.4765, cache_memory=2.1334, total_padded_tokens=298, padded_tokens_per_second=1.89
+total_pairs=10, pairs_per_second=0.063421, total_processed_tokens=17,442, processed_tokens_per_second=110.62
+total_sequences=20, sequences_per_second=0.12684, total_tokens=403, tokens_per_second=2.5559
+total_vision_tokens=10,752, vision_tokens_per_second=68.191, trained_tokens=403, processed_tokens=17,442
+end_to_end_tokens_per_second=95.644, padding_fraction=0.016798, average_sequence_length=872.1
+Training (iteration 20):
+optimizer_step=5, train_chosen_logps=-1.7757, train_chosen_reward=-0.048599, train_cons=0
+train_cons_rows=0, train_dpo_loss=4.6649, train_image_margin=0, train_loss=4.754
+train_rejected_logps=-1.8097, train_rejected_reward=-0.043921, train_replay_ce=0.089143, train_reward_accuracy=0.6
+train_reward_margin=-0.0046771, train_num_padded_tokens=294, train_num_pairs=10, train_num_processed_tokens=15,974
+train_num_sequences=20, train_num_tokens=399, train_num_vision_tokens=9,408, learning_rate=4.9968e-05
+iterations_per_second=0.07081, optimizer_steps_per_second=0.021243, preference_pairs_per_second=0.07081, trained_preference_pairs=20
+step_time=14.122, data_time_per_step=0.050785, train_time=298.9, data_time=25.196
+elapsed_time=324.12, remaining_time=3727.3, progress=0.08, peak_memory=9.1665
+active_memory=4.3625, cache_memory=2.1452, total_padded_tokens=592, padded_tokens_per_second=2.0818
+total_pairs=20, pairs_per_second=0.07081, total_processed_tokens=33,416, processed_tokens_per_second=113.11
+total_sequences=40, sequences_per_second=0.14162, total_tokens=802, tokens_per_second=2.8253
+total_vision_tokens=20,160, vision_tokens_per_second=66.618, trained_tokens=802, processed_tokens=33,416
+end_to_end_tokens_per_second=112.71, padding_fraction=0.018072, average_sequence_length=798.7
+Training (iteration 30):
+optimizer_step=7, train_chosen_logps=-1.1255, train_chosen_reward=0.0091972, train_cons=0
+train_cons_rows=0, train_dpo_loss=2.5336, train_image_margin=0, train_loss=2.5984
+train_rejected_logps=-2.9009, train_rejected_reward=-0.17052, train_replay_ce=0.064797, train_reward_accuracy=0.7
+train_reward_margin=0.17972, train_num_padded_tokens=354, train_num_pairs=10, train_num_processed_tokens=16,010
+train_num_sequences=20, train_num_tokens=413, train_num_vision_tokens=9,408, learning_rate=4.9714e-05
+iterations_per_second=0.069205, optimizer_steps_per_second=0.013841, preference_pairs_per_second=0.069205, trained_preference_pairs=30
+step_time=14.45, data_time_per_step=0.055503, train_time=443.4, data_time=25.751
+elapsed_time=469.18, remaining_time=3440.6, progress=0.12, peak_memory=9.1803
+active_memory=4.4899, cache_memory=2.1473, total_padded_tokens=946, padded_tokens_per_second=2.4499
+total_pairs=30, pairs_per_second=0.069205, total_processed_tokens=49,426, processed_tokens_per_second=110.8
+total_sequences=60, sequences_per_second=0.13841, total_tokens=1,215, tokens_per_second=2.8582
+total_vision_tokens=29,568, vision_tokens_per_second=65.108, trained_tokens=1,215, processed_tokens=49,426
+end_to_end_tokens_per_second=110.37, padding_fraction=0.021633, average_sequence_length=800.5
+Training (iteration 40):
+optimizer_step=10, train_chosen_logps=-0.87316, train_chosen_reward=0.049196, train_cons=0.0056612
+train_cons_rows=0.1, train_dpo_loss=1.3575, train_image_margin=0.27792, train_loss=1.4778
+train_rejected_logps=-5.6129, train_rejected_reward=-0.38241, train_replay_ce=0.11464, train_reward_accuracy=1
+train_reward_margin=0.43161, train_num_padded_tokens=283, train_num_pairs=10, train_num_processed_tokens=16,657
+train_num_sequences=20, train_num_tokens=362, train_num_vision_tokens=10,080, learning_rate=4.8861e-05
+iterations_per_second=0.06605, optimizer_steps_per_second=0.019815, preference_pairs_per_second=0.06605, trained_preference_pairs=40
+step_time=15.14, data_time_per_step=0.06328, train_time=594.8, data_time=26.384
+elapsed_time=621.22, remaining_time=3261.4, progress=0.16, peak_memory=9.185
+active_memory=4.37, cache_memory=2.145, total_padded_tokens=1,229, padded_tokens_per_second=1.8692
+total_pairs=40, pairs_per_second=0.06605, total_processed_tokens=66,083, processed_tokens_per_second=110.02
+total_sequences=80, sequences_per_second=0.1321, total_tokens=1,577, tokens_per_second=2.391
+total_vision_tokens=39,648, vision_tokens_per_second=66.578, trained_tokens=1,577, processed_tokens=66,083
+end_to_end_tokens_per_second=109.56, padding_fraction=0.016706, average_sequence_length=832.85
+Training (iteration 50):
+optimizer_step=12, train_chosen_logps=-0.69416, train_chosen_reward=0.043151, train_cons=0.0005347
+train_cons_rows=0.1, train_dpo_loss=1.3038, train_image_margin=0.22961, train_loss=1.3733
+train_rejected_logps=-6.1437, train_rejected_reward=-0.38421, train_replay_ce=0.068995, train_reward_accuracy=0.9
+train_reward_margin=0.42736, train_num_padded_tokens=321, train_num_pairs=10, train_num_processed_tokens=16,011
+train_num_sequences=20, train_num_tokens=392, train_num_vision_tokens=9,408, learning_rate=4.7989e-05
+iterations_per_second=0.067136, optimizer_steps_per_second=0.013427, preference_pairs_per_second=0.067136, trained_preference_pairs=50
+step_time=14.895, data_time_per_step=0.063967, train_time=743.75, data_time=27.023
+elapsed_time=770.81, remaining_time=3083.3, progress=0.2, peak_memory=9.185
+active_memory=4.4845, cache_memory=2.1327, total_padded_tokens=1,550, padded_tokens_per_second=2.1551
+total_pairs=50, pairs_per_second=0.067136, total_processed_tokens=82,094, processed_tokens_per_second=107.49
+total_sequences=100, sequences_per_second=0.13427, total_tokens=1,969, tokens_per_second=2.6317
+total_vision_tokens=49,056, vision_tokens_per_second=63.161, trained_tokens=1,969, processed_tokens=82,094
+end_to_end_tokens_per_second=107.03, padding_fraction=0.019655, average_sequence_length=800.55
+Training (iteration 60):
+optimizer_step=15, train_chosen_logps=-0.71354, train_chosen_reward=0.044271, train_cons=0.0014149
+train_cons_rows=0.1, train_dpo_loss=1.826, train_image_margin=0.64087, train_loss=1.8991
+train_rejected_logps=-5.0762, train_rejected_reward=-0.35526, train_replay_ce=0.071723, train_reward_accuracy=0.8
+train_reward_margin=0.39953, train_num_padded_tokens=309, train_num_pairs=10, train_num_processed_tokens=16,823
+train_num_sequences=20, train_num_tokens=432, train_num_vision_tokens=10,080, learning_rate=4.625e-05
+iterations_per_second=0.063362, optimizer_steps_per_second=0.019009, preference_pairs_per_second=0.063362, trained_preference_pairs=60
+step_time=15.782, data_time_per_step=0.058107, train_time=901.57, data_time=27.604
+elapsed_time=929.23, remaining_time=2942.5, progress=0.24, peak_memory=9.1994
+active_memory=4.4092, cache_memory=2.1452, total_padded_tokens=1,859, padded_tokens_per_second=1.9579
+total_pairs=60, pairs_per_second=0.063362, total_processed_tokens=98,917, processed_tokens_per_second=106.59
+total_sequences=120, sequences_per_second=0.12672, total_tokens=2,401, tokens_per_second=2.7372
+total_vision_tokens=59,136, vision_tokens_per_second=63.869, trained_tokens=2,401, processed_tokens=98,917
+end_to_end_tokens_per_second=106.2, padding_fraction=0.018036, average_sequence_length=841.15
+Training (iteration 70):
+optimizer_step=17, train_chosen_logps=-0.94345, train_chosen_reward=0.03687, train_cons=0.0087544
+train_cons_rows=0.1, train_dpo_loss=2.3835, train_image_margin=-0.060061, train_loss=2.4556
+train_rejected_logps=-7.1795, train_rejected_reward=-0.53999, train_replay_ce=0.063342, train_reward_accuracy=1
+train_reward_margin=0.57686, train_num_padded_tokens=246, train_num_pairs=10, train_num_processed_tokens=16,758
+train_num_sequences=20, train_num_tokens=394, train_num_vision_tokens=10,080, learning_rate=4.4821e-05
+iterations_per_second=0.064708, optimizer_steps_per_second=0.012942, preference_pairs_per_second=0.064708, trained_preference_pairs=70
+step_time=15.454, data_time_per_step=0.062201, train_time=1056.1, data_time=28.226
+elapsed_time=1084.4, remaining_time=2788.4, progress=0.28, peak_memory=9.2316
+active_memory=4.5295, cache_memory=2.1391, total_padded_tokens=2,105, padded_tokens_per_second=1.5918
+total_pairs=70, pairs_per_second=0.064708, total_processed_tokens=115,675, processed_tokens_per_second=108.44
+total_sequences=140, sequences_per_second=0.12942, total_tokens=2,795, tokens_per_second=2.5495
+total_vision_tokens=69,216, vision_tokens_per_second=65.226, trained_tokens=2,795, processed_tokens=115,675
+end_to_end_tokens_per_second=108, padding_fraction=0.014467, average_sequence_length=837.9Training:  28%|██▊       | 69/250 [18:04<47:35, 15.78s/it, loss=2.4556, lr=4.48e-05]Training:  28%|██▊       | 70/250 [18:04<44:13, 14.74s/it, loss=2.4556, lr=4.48e-05]Training:  28%|██▊       | 71/250 [18:20<45:37, 15.29s/it, loss=2.4556, lr=4.48e-05]Training:  29%|██▉       | 72/250 [18:33<43:18, 14.60s/it, loss=2.4556, lr=4.48e-05]Training:  29%|██▉       | 73/250 [18:51<45:24, 15.39s/it, loss=2.4556, lr=4.48e-05]Training:  30%|██▉       | 74/250 [19:08<46:26, 15.83s/it, loss=2.4556, lr=4.48e-05]Training:  30%|███       | 75/250 [19:20<43:27, 14.90s/it, loss=2.4556, lr=4.48e-05]Training:  30%|███       | 76/250 [19:33<41:06, 14.18s/it, loss=2.4556, lr=4.48e-05]Training:  31%|███       | 77/250 [19:50<43:21, 15.04s/it, loss=2.4556, lr=4.48e-05]Training:  31%|███       | 78/250 [20:11<48:28, 16.91s/it, loss=2.4556, lr=4.48e-05]Training:  32%|███▏      | 79/250 [20:33<52:11, 18.32s/it, loss=2.4556, lr=4.48e-05]Training:  32%|███▏      | 79/250 [20:46<52:11, 18.32s/it, loss=4.9200, lr=4.23e-05]                                                                                    Training:  32%|███▏      | 79/250 [20:46<52:11, 18.32s/it, loss=4.9200, lr=4.23e-05]Training:  32%|███▏      | 80/250 [20:46<47:57, 16.92s/it, loss=4.9200, lr=4.23e-05]Training:  32%|███▏      | 81/250 [21:00<44:59, 15.97s/it, loss=4.9200, lr=4.23e-05]Training:  33%|███▎      | 82/250 [21:15<43:27, 15.52s/it, loss=4.9200, lr=4.23e-05]                                                                                    Training:  33%|███▎      | 82/250 [21:29<43:27, 15.52s/it, loss=4.9200, lr=4.23e-05]Training:  33%|███▎      | 83/250 [21:29<41:52, 15.05s/it, loss=4.9200, lr=4.23e-05]Training:  34%|███▎      | 84/250 [21:47<44:50, 16.21s/it, loss=4.9200, lr=4.23e-05]Training:  34%|███▍      | 85/250 [22:01<42:44, 15.54s/it, loss=4.9200, lr=4.23e-05]Training:  34%|███▍      | 86/250 [22:24<48:14, 17.65s/it, loss=4.9200, lr=4.23e-05]Training:  35%|███▍      | 87/250 [22:38<45:07, 16.61s/it, loss=4.9200, lr=4.23e-05]Training:  35%|███▌      | 88/250 [23:00<49:15, 18.25s/it, loss=4.9200, lr=4.23e-05]Training:  36%|███▌      | 89/250 [23:13<44:35, 16.62s/it, loss=4.9200, lr=4.23e-05]Training:  36%|███▌      | 89/250 [23:29<44:35, 16.62s/it, loss=0.6103, lr=4.04e-05]                                                                                    Training:  36%|███▌      | 89/250 [23:29<44:35, 16.62s/it, loss=0.6103, lr=4.04e-05]Training:  36%|███▌      | 90/250 [23:29<44:08, 16.55s/it, loss=0.6103, lr=4.04e-05]Training:  36%|███▋      | 91/250 [23:42<40:38, 15.34s/it, loss=0.6103, lr=4.04e-05]Training:  37%|███▋      | 92/250 [24:03<45:11, 17.16s/it, loss=0.6103, lr=4.04e-05]Training:  37%|███▋      | 93/250 [24:20<44:30, 17.01s/it, loss=0.6103, lr=4.04e-05]Training:  38%|███▊      | 94/250 [24:33<41:09, 15.83s/it, loss=0.6103, lr=4.04e-05]Training:  38%|███▊      | 95/250 [24:54<44:44, 17.32s/it, loss=0.6103, lr=4.04e-05]Training:  38%|███▊      | 96/250 [25:07<40:55, 15.95s/it, loss=0.6103, lr=4.04e-05]Training:  39%|███▉      | 97/250 [25:19<38:11, 14.98s/it, loss=0.6103, lr=4.04e-05]Training:  39%|███▉      | 98/250 [25:36<39:29, 15.59s/it, loss=0.6103, lr=4.04e-05]Training:  40%|███▉      | 99/250 [25:53<40:20, 16.03s/it, loss=0.6103, lr=4.04e-05]Training:  40%|███▉      | 99/250 [26:07<40:20, 16.03s/it, loss=0.5094, lr=3.73e-05]                                                                                    Training:  40%|███▉      | 99/250 [26:07<40:20, 16.03s/it, loss=0.5094, lr=3.73e-05]Training:  40%|████      | 100/250 [26:07<37:53, 15.15s/it, loss=0.5094, lr=3.73e-05]Training:  40%|████      | 101/250 [26:24<39:23, 15.86s/it, loss=0.5094, lr=3.73e-05]Training:  41%|████      | 102/250 [26:42<40:26, 16.40s/it, loss=0.5094, lr=3.73e-05]Training:  41%|████      | 103/250 [27:00<41:38, 17.00s/it, loss=0.5094, lr=3.73e-05]Training:  42%|████▏     | 104/250 [27:24<46:02, 18.92s/it, loss=0.5094, lr=3.73e-05]Training:  42%|████▏     | 105/250 [27:42<45:24, 18.79s/it, loss=0.5094, lr=3.73e-05]Training:  42%|████▏     | 106/250 [28:05<48:03, 20.03s/it, loss=0.5094, lr=3.73e-05]Training:  43%|████▎     | 107/250 [28:24<46:43, 19.60s/it, loss=0.5094, lr=3.73e-05]Training:  43%|████▎     | 108/250 [28:38<42:34, 17.99s/it, loss=0.5094, lr=3.73e-05]Training:  44%|████▎     | 109/250 [28:54<41:00, 17.45s/it, loss=0.5094, lr=3.73e-05]Training:  44%|████▎     | 109/250 [29:00<41:00, 17.45s/it, loss=0.4020, lr=3.51e-05]                                                                                     Training:  44%|████▎     | 109/250 [29:00<41:00, 17.45s/it, loss=0.4020, lr=3.51e-05]Training:  44%|████▍     | 110/250 [29:00<32:57, 14.12s/it, loss=0.4020, lr=3.51e-05]Training:  44%|████▍     | 111/250 [29:07<27:29, 11.87s/it, loss=0.4020, lr=3.51e-05]Training:  45%|████▍     | 112/250 [29:14<23:41, 10.30s/it, loss=0.4020, lr=3.51e-05]Training:  45%|████▌     | 113/250 [29:20<21:00,  9.20s/it, loss=0.4020, lr=3.51e-05]Training:  46%|████▌     | 114/250 [29:30<21:00,  9.27s/it, loss=0.4020, lr=3.51e-05]Training:  46%|████▌     | 115/250 [29:39<20:57,  9.31s/it, loss=0.4020, lr=3.51e-05]Training:  46%|████▋     | 116/250 [29:46<19:02,  8.53s/it, loss=0.4020, lr=3.51e-05]Training:  47%|████▋     | 117/250 [29:52<17:29,  7.89s/it, loss=0.4020, lr=3.51e-05]Training:  47%|████▋     | 118/250 [30:03<19:09,  8.71s/it, loss=0.4020, lr=3.51e-05]Training:  48%|████▊     | 119/250 [30:09<17:28,  8.00s/it, loss=0.4020, lr=3.51e-05]Training:  48%|████▊     | 119/250 [30:18<17:28,  8.00s/it, loss=0.6756, lr=3.17e-05]                                                                                     Training:  48%|████▊     | 119/250 [30:18<17:28,  8.00s/it, loss=0.6756, lr=3.17e-05]Training:  48%|████▊     | 120/250 [30:18<18:13,  8.41s/it, loss=0.6756, lr=3.17e-05]Training:  48%|████▊     | 121/250 [30:25<16:48,  7.82s/it, loss=0.6756, lr=3.17e-05]Training:  49%|████▉     | 122/250 [30:36<18:30,  8.67s/it, loss=0.6756, lr=3.17e-05]Training:  49%|████▉     | 123/250 [30:42<16:56,  8.00s/it, loss=0.6756, lr=3.17e-05]Training:  50%|████▉     | 124/250 [30:49<15:53,  7.57s/it, loss=0.6756, lr=3.17e-05]                                                                                     Training:  50%|████▉     | 124/250 [35:49<15:53,  7.57s/it, loss=0.6756, lr=3.17e-05]Training:  50%|█████     | 125/250 [35:49<3:18:56, 95.49s/it, loss=0.6756, lr=3.17e-05]Training:  50%|█████     | 126/250 [36:04<2:27:22, 71.31s/it, loss=0.6756, lr=3.17e-05]Training:  51%|█████     | 127/250 [36:13<1:47:43, 52.55s/it, loss=0.6756, lr=3.17e-05]Training:  51%|█████     | 128/250 [36:21<1:20:03, 39.37s/it, loss=0.6756, lr=3.17e-05]Training:  52%|█████▏    | 129/250 [36:34<1:03:01, 31.25s/it, loss=0.6756, lr=3.17e-05]Training:  52%|█████▏    | 129/250 [36:48<1:03:01, 31.25s/it, loss=0.4418, lr=2.93e-05]                                                                                       
+Training (iteration 80):
+optimizer_step=20, train_chosen_logps=-1.1983, train_chosen_reward=0.00048197, train_cons=0.0082003
+train_cons_rows=0.2, train_dpo_loss=4.7782, train_image_margin=0.94849, train_loss=4.92
+train_rejected_logps=-4.8672, train_rejected_reward=-0.32402, train_replay_ce=0.1336, train_reward_accuracy=0.7
+train_reward_margin=0.3245, train_num_padded_tokens=303, train_num_pairs=10, train_num_processed_tokens=16,029
+train_num_sequences=20, train_num_tokens=377, train_num_vision_tokens=9,408, learning_rate=4.2317e-05
+iterations_per_second=0.061784, optimizer_steps_per_second=0.018535, preference_pairs_per_second=0.061784, trained_preference_pairs=80
+step_time=16.185, data_time_per_step=0.0621, train_time=1218, data_time=28.847
+elapsed_time=1246.9, remaining_time=2649.6, progress=0.32, peak_memory=9.2321
+active_memory=4.4153, cache_memory=2.148, total_padded_tokens=2,408, padded_tokens_per_second=1.8721
+total_pairs=80, pairs_per_second=0.061784, total_processed_tokens=131,704, processed_tokens_per_second=99.033
+total_sequences=160, sequences_per_second=0.12357, total_tokens=3,172, tokens_per_second=2.3293
+total_vision_tokens=78,624, vision_tokens_per_second=58.126, trained_tokens=3,172, processed_tokens=131,704
+end_to_end_tokens_per_second=98.655, padding_fraction=0.018553, average_sequence_length=801.45
+Iter 83: saved trainable weights to adapters/qwen25vl3b_cset_r_noimg_l1/adapters.safetensors and adapters/qwen25vl3b_cset_r_noimg_l1/0000083_adapters.safetensors.
+Training (iteration 90):
+optimizer_step=22, train_chosen_logps=-0.35435, train_chosen_reward=0.063444, train_cons=0.005676
+train_cons_rows=0.2, train_dpo_loss=0.52753, train_image_margin=0.34255, train_loss=0.61032
+train_rejected_logps=-5.3093, train_rejected_reward=-0.34579, train_replay_ce=0.07711, train_reward_accuracy=0.8
+train_reward_margin=0.40924, train_num_padded_tokens=256, train_num_pairs=10, train_num_processed_tokens=14,700
+train_num_sequences=20, train_num_tokens=409, train_num_vision_tokens=8,064, learning_rate=4.0433e-05
+iterations_per_second=0.061564, optimizer_steps_per_second=0.012313, preference_pairs_per_second=0.061564, trained_preference_pairs=90
+step_time=16.243, data_time_per_step=0.059669, train_time=1380.4, data_time=29.444
+elapsed_time=1410, remaining_time=2506.6, progress=0.36, peak_memory=9.2321
+active_memory=4.532, cache_memory=2.1286, total_padded_tokens=2,664, padded_tokens_per_second=1.576
+total_pairs=90, pairs_per_second=0.061564, total_processed_tokens=146,404, processed_tokens_per_second=90.499
+total_sequences=180, sequences_per_second=0.12313, total_tokens=3,581, tokens_per_second=2.518
+total_vision_tokens=86,688, vision_tokens_per_second=49.645, trained_tokens=3,581, processed_tokens=146,404
+end_to_end_tokens_per_second=90.167, padding_fraction=0.017117, average_sequence_length=735
+Training (iteration 100):
+optimizer_step=25, train_chosen_logps=-0.32296, train_chosen_reward=0.11372, train_cons=0.0099585
+train_cons_rows=0.2, train_dpo_loss=0.44217, train_image_margin=1.1257, train_loss=0.50942
+train_rejected_logps=-7.0263, train_rejected_reward=-0.56091, train_replay_ce=0.057297, train_reward_accuracy=0.8
+train_reward_margin=0.67463, train_num_padded_tokens=255, train_num_pairs=10, train_num_processed_tokens=15,437
+train_num_sequences=20, train_num_tokens=441, train_num_vision_tokens=8,736, learning_rate=3.7339e-05
+iterations_per_second=0.063908, optimizer_steps_per_second=0.019173, preference_pairs_per_second=0.063908, trained_preference_pairs=100
+step_time=15.647, data_time_per_step=0.060891, train_time=1536.9, data_time=30.053
+elapsed_time=1567.1, remaining_time=2350.6, progress=0.4, peak_memory=9.2321
+active_memory=4.4002, cache_memory=2.1479, total_padded_tokens=2,919, padded_tokens_per_second=1.6297
+total_pairs=100, pairs_per_second=0.063908, total_processed_tokens=161,841, processed_tokens_per_second=98.655
+total_sequences=200, sequences_per_second=0.12782, total_tokens=4,022, tokens_per_second=2.8184
+total_vision_tokens=95,424, vision_tokens_per_second=55.83, trained_tokens=4,022, processed_tokens=161,841
+end_to_end_tokens_per_second=98.273, padding_fraction=0.01625, average_sequence_length=771.85
+Training (iteration 110):
+optimizer_step=27, train_chosen_logps=-0.056777, train_chosen_reward=0.11128, train_cons=0.0025618
+train_cons_rows=0.3, train_dpo_loss=0.36762, train_image_margin=1.5594, train_loss=0.40197
+train_rejected_logps=-9.3468, train_rejected_reward=-0.79699, train_replay_ce=0.03179, train_reward_accuracy=1
+train_reward_margin=0.90828, train_num_padded_tokens=298, train_num_pairs=10, train_num_processed_tokens=16,674
+train_num_sequences=20, train_num_tokens=362, train_num_vision_tokens=10,080, learning_rate=3.5133e-05
+iterations_per_second=0.057777, optimizer_steps_per_second=0.011555, preference_pairs_per_second=0.057777, trained_preference_pairs=110
+step_time=17.308, data_time_per_step=0.06779, train_time=1710, data_time=30.731
+elapsed_time=1740.8, remaining_time=2215.6, progress=0.44, peak_memory=9.2578
+active_memory=4.7281, cache_memory=2.1507, total_padded_tokens=3,217, padded_tokens_per_second=1.7218
+total_pairs=110, pairs_per_second=0.057777, total_processed_tokens=178,515, processed_tokens_per_second=96.338
+total_sequences=220, sequences_per_second=0.11555, total_tokens=4,384, tokens_per_second=2.0915
+total_vision_tokens=105,504, vision_tokens_per_second=58.24, trained_tokens=4,384, processed_tokens=178,515
+end_to_end_tokens_per_second=95.962, padding_fraction=0.017558, average_sequence_length=833.7
+Training (iteration 120):
+optimizer_step=30, train_chosen_logps=-0.39405, train_chosen_reward=0.075174, train_cons=5.531e-05
+train_cons_rows=0.1, train_dpo_loss=0.61245, train_image_margin=0.70151, train_loss=0.67557
+train_rejected_logps=-6.9024, train_rejected_reward=-0.5065, train_replay_ce=0.063065, train_reward_accuracy=0.8
+train_reward_margin=0.58167, train_num_padded_tokens=267, train_num_pairs=10, train_num_processed_tokens=15,457
+train_num_sequences=20, train_num_tokens=427, train_num_vision_tokens=8,736, learning_rate=3.1669e-05
+iterations_per_second=0.12884, optimizer_steps_per_second=0.038651, preference_pairs_per_second=0.12884, trained_preference_pairs=120
+step_time=7.7618, data_time_per_step=0.052583, train_time=1787.6, data_time=31.257
+elapsed_time=1819, remaining_time=1970.5, progress=0.48, peak_memory=9.2578
+active_memory=4.4232, cache_memory=2.1433, total_padded_tokens=3,484, padded_tokens_per_second=3.4399
+total_pairs=120, pairs_per_second=0.12884, total_processed_tokens=193,972, processed_tokens_per_second=199.14
+total_sequences=240, sequences_per_second=0.25767, total_tokens=4,811, tokens_per_second=5.5013
+total_vision_tokens=114,240, vision_tokens_per_second=112.55, trained_tokens=4,811, processed_tokens=193,972
+end_to_end_tokens_per_second=197.8, padding_fraction=0.01698, average_sequence_length=772.85
+Validation (iteration 125):
+val_chosen_logps=-0.34435, val_chosen_reward=0.087633, val_cons=0.00021745, val_cons_rows=0.15094
+val_dpo_loss=1.1374, val_image_margin=1.0467, val_loss=1.1882, val_rejected_logps=-8.4927
+val_rejected_reward=-0.70305, val_replay_ce=0.050511, val_reward_accuracy=0.96226, val_reward_margin=0.79068
+val_num_padded_tokens=1,562, val_num_pairs=53, val_num_processed_tokens=85,596, val_num_sequences=106
+val_num_tokens=2,163, val_num_vision_tokens=50,400, val_time=294.27, val_compute_time=289.27
+val_padded_tokens_per_second=5.3998, val_pairs_per_second=0.18322, val_processed_tokens_per_second=295.91, val_sequences_per_second=0.36644
+val_tokens_per_second=7.4775, val_vision_tokens_per_second=174.23
+Training (iteration 130):
+optimizer_step=32, train_chosen_logps=-0.041767, train_chosen_reward=0.13622, train_cons=0.0058103
+train_cons_rows=0.3, train_dpo_loss=0.38207, train_image_margin=2.161, train_loss=0.4418
+train_rejected_logps=-8.2055, train_rejected_reward=-0.65244, train_replay_ce=0.053923, train_reward_accuracy=1
+train_reward_margin=0.78866, train_num_padded_tokens=296, train_num_pairs=10, train_num_processed_tokens=13,956
+train_num_sequences=20, train_num_tokens=393, train_num_vision_tokens=7,392, learning_rate=2.9295e-05
+iterations_per_second=0.10603, optimizer_steps_per_second=0.021205, preference_pairs_per_second=0.10603, trained_preference_pairs=130
+step_time=9.4316, data_time_per_step=0.054651, train_time=1881.9, data_time=31.803
+elapsed_time=2208.1, remaining_time=2038.3, progress=0.52, peak_memory=9.937
+active_memory=5.4233, cache_memory=2.14, total_padded_tokens=3,780, padded_tokens_per_second=3.1384
+total_pairs=130, pairs_per_second=0.10603, total_processed_tokens=207,928, processed_tokens_per_second=147.97
+total_sequences=260, sequences_per_second=0.21205, total_tokens=5,204, tokens_per_second=4.1668
+total_vision_tokens=121,632, vision_tokens_per_second=78.375, trained_tokens=5,204, processed_tokens=207,928
+end_to_end_tokens_per_second=147.12, padding_fraction=0.020769, average_sequence_length=697.8Training:  52%|█████▏    | 129/250 [36:48<1:03:01, 31.25s/it, loss=0.4418, lr=2.93e-05]Training:  52%|█████▏    | 130/250 [36:48<52:02, 26.02s/it, loss=0.4418, lr=2.93e-05]  Training:  52%|█████▏    | 131/250 [37:00<43:46, 22.07s/it, loss=0.4418, lr=2.93e-05]Training:  53%|█████▎    | 132/250 [37:11<36:19, 18.47s/it, loss=0.4418, lr=2.93e-05]Training:  53%|█████▎    | 133/250 [37:19<30:21, 15.57s/it, loss=0.4418, lr=2.93e-05]Training:  54%|█████▎    | 134/250 [37:33<28:58, 14.99s/it, loss=0.4418, lr=2.93e-05]Training:  54%|█████▍    | 135/250 [37:45<27:14, 14.22s/it, loss=0.4418, lr=2.93e-05]Training:  54%|█████▍    | 136/250 [37:54<23:38, 12.44s/it, loss=0.4418, lr=2.93e-05]Training:  55%|█████▍    | 137/250 [38:06<23:19, 12.39s/it, loss=0.4418, lr=2.93e-05]Training:  55%|█████▌    | 138/250 [38:14<20:56, 11.22s/it, loss=0.4418, lr=2.93e-05]Training:  56%|█████▌    | 139/250 [38:23<19:10, 10.36s/it, loss=0.4418, lr=2.93e-05]Training:  56%|█████▌    | 139/250 [38:32<19:10, 10.36s/it, loss=0.4641, lr=2.57e-05]                                                                                     Training:  56%|█████▌    | 139/250 [38:32<19:10, 10.36s/it, loss=0.4641, lr=2.57e-05]Training:  56%|█████▌    | 140/250 [38:32<18:12,  9.94s/it, loss=0.4641, lr=2.57e-05]Training:  56%|█████▋    | 141/250 [38:40<17:17,  9.51s/it, loss=0.4641, lr=2.57e-05]Training:  57%|█████▋    | 142/250 [38:55<20:00, 11.12s/it, loss=0.4641, lr=2.57e-05]Training:  57%|█████▋    | 143/250 [39:12<22:39, 12.70s/it, loss=0.4641, lr=2.57e-05]Training:  58%|█████▊    | 144/250 [39:21<20:40, 11.70s/it, loss=0.4641, lr=2.57e-05]Training:  58%|█████▊    | 145/250 [39:31<19:23, 11.08s/it, loss=0.4641, lr=2.57e-05]Training:  58%|█████▊    | 146/250 [39:40<18:14, 10.52s/it, loss=0.4641, lr=2.57e-05]Training:  59%|█████▉    | 147/250 [39:52<18:53, 11.01s/it, loss=0.4641, lr=2.57e-05]Training:  59%|█████▉    | 148/250 [40:08<21:24, 12.60s/it, loss=0.4641, lr=2.57e-05]Training:  60%|█████▉    | 149/250 [40:17<19:04, 11.33s/it, loss=0.4641, lr=2.57e-05]Training:  60%|█████▉    | 149/250 [40:29<19:04, 11.33s/it, loss=20.5709, lr=2.33e-05]                                                                                      Training:  60%|█████▉    | 149/250 [40:29<19:04, 11.33s/it, loss=20.5709, lr=2.33e-05]Training:  60%|██████    | 150/250 [40:29<19:33, 11.73s/it, loss=20.5709, lr=2.33e-05]Training:  60%|██████    | 151/250 [40:39<18:09, 11.01s/it, loss=20.5709, lr=2.33e-05]Training:  61%|██████    | 152/250 [40:46<16:24, 10.05s/it, loss=20.5709, lr=2.33e-05]Training:  61%|██████    | 153/250 [40:55<15:31,  9.60s/it, loss=20.5709, lr=2.33e-05]Training:  62%|██████▏   | 154/250 [41:04<15:07,  9.46s/it, loss=20.5709, lr=2.33e-05]Training:  62%|██████▏   | 155/250 [41:17<16:28, 10.41s/it, loss=20.5709, lr=2.33e-05]Training:  62%|██████▏   | 156/250 [41:26<15:36,  9.96s/it, loss=20.5709, lr=2.33e-05]Training:  63%|██████▎   | 157/250 [41:42<18:14, 11.77s/it, loss=20.5709, lr=2.33e-05]Training:  63%|██████▎   | 158/250 [41:50<16:26, 10.72s/it, loss=20.5709, lr=2.33e-05]Training:  64%|██████▎   | 159/250 [42:04<17:54, 11.80s/it, loss=20.5709, lr=2.33e-05]Training:  64%|██████▎   | 159/250 [42:12<17:54, 11.80s/it, loss=nan, lr=1.99e-05]                                                                                      Training:  64%|██████▎   | 159/250 [42:12<17:54, 11.80s/it, loss=nan, lr=1.99e-05]Training:  64%|██████▍   | 160/250 [42:12<16:08, 10.76s/it, loss=nan, lr=1.99e-05]Training:  64%|██████▍   | 161/250 [42:24<16:12, 10.93s/it, loss=nan, lr=1.99e-05]Training:  65%|██████▍   | 162/250 [42:39<18:07, 12.35s/it, loss=nan, lr=1.99e-05]Training:  65%|██████▌   | 163/250 [42:54<18:51, 13.01s/it, loss=nan, lr=1.99e-05]Training:  66%|██████▌   | 164/250 [43:03<17:03, 11.91s/it, loss=nan, lr=1.99e-05]Training:  66%|██████▌   | 165/250 [43:12<15:25, 10.89s/it, loss=nan, lr=1.99e-05]                                                                                  Training:  66%|██████▌   | 165/250 [43:24<15:25, 10.89s/it, loss=nan, lr=1.99e-05]Training:  66%|██████▋   | 166/250 [43:24<15:47, 11.28s/it, loss=nan, lr=1.99e-05]Training:  67%|██████▋   | 167/250 [43:38<16:35, 11.99s/it, loss=nan, lr=1.99e-05]Training:  67%|██████▋   | 168/250 [43:50<16:37, 12.16s/it, loss=nan, lr=1.99e-05]Training:  68%|██████▊   | 169/250 [43:58<14:38, 10.84s/it, loss=nan, lr=1.99e-05]Training:  68%|██████▊   | 169/250 [44:07<14:38, 10.84s/it, loss=nan, lr=1.77e-05]                                                                                  Training:  68%|██████▊   | 169/250 [44:07<14:38, 10.84s/it, loss=nan, lr=1.77e-05]Training:  68%|██████▊   | 170/250 [44:07<13:32, 10.16s/it, loss=nan, lr=1.77e-05]Training:  68%|██████▊   | 171/250 [44:15<12:48,  9.73s/it, loss=nan, lr=1.77e-05]Training:  69%|██████▉   | 172/250 [44:24<12:14,  9.42s/it, loss=nan, lr=1.77e-05]Training:  69%|██████▉   | 173/250 [44:40<14:27, 11.26s/it, loss=nan, lr=1.77e-05]Training:  70%|██████▉   | 174/250 [44:54<15:32, 12.27s/it, loss=nan, lr=1.77e-05]Training:  70%|███████   | 175/250 [45:03<14:08, 11.31s/it, loss=nan, lr=1.77e-05]Training:  70%|███████   | 176/250 [45:13<13:14, 10.74s/it, loss=nan, lr=1.77e-05]Training:  71%|███████   | 177/250 [45:21<12:16, 10.08s/it, loss=nan, lr=1.77e-05]Training:  71%|███████   | 178/250 [45:34<13:05, 10.91s/it, loss=nan, lr=1.77e-05]Training:  72%|███████▏  | 179/250 [45:47<13:38, 11.53s/it, loss=nan, lr=1.77e-05]Training:  72%|███████▏  | 179/250 [46:02<13:38, 11.53s/it, loss=nan, lr=1.46e-05]                                                                                  Training:  72%|███████▏  | 179/250 [46:02<13:38, 11.53s/it, loss=nan, lr=1.46e-05]Training:  72%|███████▏  | 180/250 [46:02<14:38, 12.55s/it, loss=nan, lr=1.46e-05]Training:  72%|███████▏  | 181/250 [46:12<13:24, 11.66s/it, loss=nan, lr=1.46e-05]Training:  73%|███████▎  | 182/250 [46:23<13:17, 11.73s/it, loss=nan, lr=1.46e-05]Training:  73%|███████▎  | 183/250 [46:36<13:26, 12.04s/it, loss=nan, lr=1.46e-05]Training:  74%|███████▎  | 184/250 [46:46<12:26, 11.32s/it, loss=nan, lr=1.46e-05]Training:  74%|███████▍  | 185/250 [46:55<11:28, 10.60s/it, loss=nan, lr=1.46e-05]Training:  74%|███████▍  | 186/250 [47:04<10:47, 10.12s/it, loss=nan, lr=1.46e-05]Training:  75%|███████▍  | 187/250 [47:13<10:16,  9.79s/it, loss=nan, lr=1.46e-05]Training:  75%|███████▌  | 188/250 [47:21<09:34,  9.27s/it, loss=nan, lr=1.46e-05]Training:  76%|███████▌  | 189/250 [47:32<10:08,  9.97s/it, loss=nan, lr=1.46e-05]Training:  76%|███████▌  | 189/250 [47:42<10:08,  9.97s/it, loss=nan, lr=1.27e-05]                                                                                  Training:  76%|███████▌  | 189/250 [47:42<10:08,  9.97s/it, loss=nan, lr=1.27e-05]Training:  76%|███████▌  | 190/250 [47:42<09:57,  9.96s/it, loss=nan, lr=1.27e-05]Training:  76%|███████▋  | 191/250 [47:57<11:14, 11.43s/it, loss=nan, lr=1.27e-05]Training:  77%|███████▋  | 192/250 [48:11<11:35, 11.98s/it, loss=nan, lr=1.27e-05]Training:  77%|███████▋  | 193/250 [48:24<11:48, 12.43s/it, loss=nan, lr=1.27e-05]Training:  78%|███████▊  | 194/250 [48:37<11:40, 12.51s/it, loss=nan, lr=1.27e-05]Training:  78%|███████▊  | 195/250 [48:46<10:27, 11.41s/it, loss=nan, lr=1.27e-05]Training:  78%|███████▊  | 196/250 [48:58<10:24, 11.57s/it, loss=nan, lr=1.27e-05]Training:  79%|███████▉  | 197/250 [49:11<10:36, 12.01s/it, loss=nan, lr=1.27e-05]Training:  79%|███████▉  | 198/250 [49:19<09:29, 10.96s/it, loss=nan, lr=1.27e-05]Training:  80%|███████▉  | 199/250 [49:35<10:35, 12.46s/it, loss=nan, lr=1.27e-05]Training:  80%|███████▉  | 199/250 [49:49<10:35, 12.46s/it, loss=nan, lr=1.02e-05]                                                                                  
+Training (iteration 140):
+optimizer_step=35, train_chosen_logps=-0.17565, train_chosen_reward=0.09604, train_cons=0
+train_cons_rows=0, train_dpo_loss=0.40732, train_image_margin=0, train_loss=0.46406
+train_rejected_logps=-8.9743, train_rejected_reward=-0.73137, train_replay_ce=0.056744, train_reward_accuracy=0.9
+train_reward_margin=0.82741, train_num_padded_tokens=310, train_num_pairs=10, train_num_processed_tokens=16,022
+train_num_sequences=20, train_num_tokens=394, train_num_vision_tokens=9,408, learning_rate=2.5705e-05
+iterations_per_second=0.096485, optimizer_steps_per_second=0.028945, preference_pairs_per_second=0.096485, trained_preference_pairs=140
+step_time=10.364, data_time_per_step=0.04882, train_time=1985.5, data_time=32.291
+elapsed_time=2312.2, remaining_time=1816.8, progress=0.56, peak_memory=10.242
+active_memory=5.2421, cache_memory=2.1455, total_padded_tokens=4,090, padded_tokens_per_second=2.991
+total_pairs=140, pairs_per_second=0.096485, total_processed_tokens=223,950, processed_tokens_per_second=154.59
+total_sequences=280, sequences_per_second=0.19297, total_tokens=5,598, tokens_per_second=3.8015
+total_vision_tokens=131,040, vision_tokens_per_second=90.773, trained_tokens=5,598, processed_tokens=223,950
+end_to_end_tokens_per_second=153.86, padding_fraction=0.018981, average_sequence_length=801.1
+Training (iteration 150):
+optimizer_step=37, train_chosen_logps=-4.0324, train_chosen_reward=-0.28849, train_cons=1.9026
+train_cons_rows=0.3, train_dpo_loss=18.567, train_image_margin=4.9756, train_loss=20.571
+train_rejected_logps=-10.45, train_rejected_reward=-0.84156, train_replay_ce=0.10142, train_reward_accuracy=0.6
+train_reward_margin=0.55306, train_num_padded_tokens=308, train_num_pairs=10, train_num_processed_tokens=14,744
+train_num_sequences=20, train_num_tokens=421, train_num_vision_tokens=8,064, learning_rate=2.3331e-05
+iterations_per_second=0.085562, optimizer_steps_per_second=0.017112, preference_pairs_per_second=0.085562, trained_preference_pairs=150
+step_time=11.687, data_time_per_step=0.061747, train_time=2102.4, data_time=32.909
+elapsed_time=2429.7, remaining_time=1619.8, progress=0.6, peak_memory=10.242
+active_memory=5.3832, cache_memory=2.1437, total_padded_tokens=4,398, padded_tokens_per_second=2.6353
+total_pairs=150, pairs_per_second=0.085562, total_processed_tokens=238,694, processed_tokens_per_second=126.15
+total_sequences=300, sequences_per_second=0.17112, total_tokens=6,019, tokens_per_second=3.6022
+total_vision_tokens=139,104, vision_tokens_per_second=68.997, trained_tokens=6,019, processed_tokens=238,694
+end_to_end_tokens_per_second=125.49, padding_fraction=0.020462, average_sequence_length=737.2
+Training (iteration 160):
+optimizer_step=40, train_chosen_logps=nan, train_chosen_reward=nan, train_cons=nan
+train_cons_rows=0.2, train_dpo_loss=nan, train_image_margin=nan, train_loss=nan
+train_rejected_logps=nan, train_rejected_reward=nan, train_replay_ce=nan, train_reward_accuracy=0.1
+train_reward_margin=nan, train_num_padded_tokens=305, train_num_pairs=10, train_num_processed_tokens=13,915
+train_num_sequences=20, train_num_tokens=359, train_num_vision_tokens=7,392, learning_rate=1.9867e-05
+iterations_per_second=0.097314, optimizer_steps_per_second=0.029194, preference_pairs_per_second=0.097314, trained_preference_pairs=160
+step_time=10.276, data_time_per_step=0.051141, train_time=2205.2, data_time=33.42
+elapsed_time=2533, remaining_time=1424.8, progress=0.64, peak_memory=10.242
+active_memory=5.2635, cache_memory=2.1448, total_padded_tokens=4,703, padded_tokens_per_second=2.9681
+total_pairs=160, pairs_per_second=0.097314, total_processed_tokens=252,609, processed_tokens_per_second=135.41
+total_sequences=320, sequences_per_second=0.19463, total_tokens=6,378, tokens_per_second=3.4936
+total_vision_tokens=146,496, vision_tokens_per_second=71.934, trained_tokens=6,378, processed_tokens=252,609
+end_to_end_tokens_per_second=134.74, padding_fraction=0.021449, average_sequence_length=695.75
+Iter 166: saved trainable weights to adapters/qwen25vl3b_cset_r_noimg_l1/adapters.safetensors and adapters/qwen25vl3b_cset_r_noimg_l1/0000166_adapters.safetensors.
+Training (iteration 170):
+optimizer_step=42, train_chosen_logps=nan, train_chosen_reward=nan, train_cons=nan
+train_cons_rows=0.2, train_dpo_loss=nan, train_image_margin=nan, train_loss=nan
+train_rejected_logps=nan, train_rejected_reward=nan, train_replay_ce=nan, train_reward_accuracy=0
+train_reward_margin=nan, train_num_padded_tokens=365, train_num_pairs=10, train_num_processed_tokens=16,063
+train_num_sequences=20, train_num_tokens=401, train_num_vision_tokens=9,408, learning_rate=1.7661e-05
+iterations_per_second=0.088242, optimizer_steps_per_second=0.017648, preference_pairs_per_second=0.088242, trained_preference_pairs=170
+step_time=11.332, data_time_per_step=0.0579, train_time=2318.5, data_time=33.999
+elapsed_time=2647.1, remaining_time=1245.7, progress=0.68, peak_memory=10.242
+active_memory=5.3881, cache_memory=2.1377, total_padded_tokens=5,068, padded_tokens_per_second=3.2209
+total_pairs=170, pairs_per_second=0.088242, total_processed_tokens=268,672, processed_tokens_per_second=141.74
+total_sequences=340, sequences_per_second=0.17648, total_tokens=6,779, tokens_per_second=3.5385
+total_vision_tokens=155,904, vision_tokens_per_second=83.019, trained_tokens=6,779, processed_tokens=268,672
+end_to_end_tokens_per_second=141.02, padding_fraction=0.022218, average_sequence_length=803.15
+Training (iteration 180):
+optimizer_step=45, train_chosen_logps=nan, train_chosen_reward=nan, train_cons=nan
+train_cons_rows=0.3, train_dpo_loss=nan, train_image_margin=nan, train_loss=nan
+train_rejected_logps=nan, train_rejected_reward=nan, train_replay_ce=nan, train_reward_accuracy=0
+train_reward_margin=nan, train_num_padded_tokens=288, train_num_pairs=10, train_num_processed_tokens=14,604
+train_num_sequences=20, train_num_tokens=360, train_num_vision_tokens=8,064, learning_rate=1.4567e-05
+iterations_per_second=0.087115, optimizer_steps_per_second=0.026135, preference_pairs_per_second=0.087115, trained_preference_pairs=180
+step_time=11.479, data_time_per_step=0.058248, train_time=2433.3, data_time=34.582
+elapsed_time=2762.5, remaining_time=1074.3, progress=0.72, peak_memory=10.242
+active_memory=5.2784, cache_memory=2.1477, total_padded_tokens=5,356, padded_tokens_per_second=2.5089
+total_pairs=180, pairs_per_second=0.087115, total_processed_tokens=283,276, processed_tokens_per_second=127.22
+total_sequences=360, sequences_per_second=0.17423, total_tokens=7,139, tokens_per_second=3.1362
+total_vision_tokens=163,968, vision_tokens_per_second=70.25, trained_tokens=7,139, processed_tokens=283,276
+end_to_end_tokens_per_second=126.58, padding_fraction=0.019339, average_sequence_length=730.2
+Training (iteration 190):
+optimizer_step=47, train_chosen_logps=nan, train_chosen_reward=nan, train_cons=0
+train_cons_rows=0, train_dpo_loss=nan, train_image_margin=0, train_loss=nan
+train_rejected_logps=nan, train_rejected_reward=nan, train_replay_ce=nan, train_reward_accuracy=0
+train_reward_margin=nan, train_num_padded_tokens=278, train_num_pairs=10, train_num_processed_tokens=15,414
+train_num_sequences=20, train_num_tokens=447, train_num_vision_tokens=8,736, learning_rate=1.2683e-05
+iterations_per_second=0.10006, optimizer_steps_per_second=0.020012, preference_pairs_per_second=0.10006, trained_preference_pairs=190
+step_time=9.9941, data_time_per_step=0.04884, train_time=2533.2, data_time=35.07
+elapsed_time=2862.9, remaining_time=904.08, progress=0.76, peak_memory=10.242
+active_memory=5.3924, cache_memory=2.1472, total_padded_tokens=5,634, padded_tokens_per_second=2.7816
+total_pairs=190, pairs_per_second=0.10006, total_processed_tokens=298,690, processed_tokens_per_second=154.23
+total_sequences=380, sequences_per_second=0.20012, total_tokens=7,586, tokens_per_second=4.4726
+total_vision_tokens=172,704, vision_tokens_per_second=87.412, trained_tokens=7,586, processed_tokens=298,690
+end_to_end_tokens_per_second=153.48, padding_fraction=0.017716, average_sequence_length=770.7
+Training (iteration 200):
+optimizer_step=50, train_chosen_logps=nan, train_chosen_reward=nan, train_cons=nan
+train_cons_rows=0.4, train_dpo_loss=nan, train_image_margin=nan, train_loss=nan
+train_rejected_logps=nan, train_rejected_reward=nan, train_replay_ce=nan, train_reward_accuracy=0
+train_reward_margin=nan, train_num_padded_tokens=273, train_num_pairs=10, train_num_processed_tokens=16,187
+train_num_sequences=20, train_num_tokens=440, train_num_vision_tokens=9,408, learning_rate=1.0179e-05
+iterations_per_second=0.079273, optimizer_steps_per_second=0.023782, preference_pairs_per_second=0.079273, trained_preference_pairs=200
+step_time=12.615, data_time_per_step=0.074336, train_time=2659.4, data_time=35.813
+elapsed_time=2989.8, remaining_time=747.46, progress=0.8, peak_memory=10.242
+active_memory=5.294, cache_memory=2.1453, total_padded_tokens=5,907, padded_tokens_per_second=2.1641
+total_pairs=200, pairs_per_second=0.079273, total_processed_tokens=314,877, processed_tokens_per_second=128.32
+total_sequences=400, sequences_per_second=0.15855, total_tokens=8,026, tokens_per_second=3.488
+total_vision_tokens=182,112, vision_tokens_per_second=74.58, trained_tokens=8,026, processed_tokens=314,877
+end_to_end_tokens_per_second=127.57, padding_fraction=0.016586, average_sequence_length=809.35Training:  80%|███████▉  | 199/250 [49:49<10:35, 12.46s/it, loss=nan, lr=1.02e-05]Training:  80%|████████  | 200/250 [49:49<10:50, 13.01s/it, loss=nan, lr=1.02e-05]Training:  80%|████████  | 201/250 [49:58<09:28, 11.59s/it, loss=nan, lr=1.02e-05]Training:  81%|████████  | 202/250 [50:07<08:38, 10.80s/it, loss=nan, lr=1.02e-05]Training:  81%|████████  | 203/250 [50:18<08:38, 11.04s/it, loss=nan, lr=1.02e-05]Training:  82%|████████▏ | 204/250 [50:26<07:50, 10.24s/it, loss=nan, lr=1.02e-05]Training:  82%|████████▏ | 205/250 [50:36<07:27,  9.95s/it, loss=nan, lr=1.02e-05]Training:  82%|████████▏ | 206/250 [50:50<08:14, 11.25s/it, loss=nan, lr=1.02e-05]Training:  83%|████████▎ | 207/250 [51:00<07:42, 10.76s/it, loss=nan, lr=1.02e-05]Training:  83%|████████▎ | 208/250 [51:09<07:09, 10.21s/it, loss=nan, lr=1.02e-05]Training:  84%|████████▎ | 209/250 [51:17<06:37,  9.70s/it, loss=nan, lr=1.02e-05]Training:  84%|████████▎ | 209/250 [51:26<06:37,  9.70s/it, loss=nan, lr=8.75e-06]                                                                                  Training:  84%|████████▎ | 209/250 [51:26<06:37,  9.70s/it, loss=nan, lr=8.75e-06]Training:  84%|████████▍ | 210/250 [51:26<06:17,  9.43s/it, loss=nan, lr=8.75e-06]/opt/homebrew/Cellar/python@3.13/3.13.16/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/resource_tracker.py:479: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/mp-cswgd8bd'}
+  warnings.warn(

@@ -1,0 +1,73 @@
+\textbf{Evaluation.} Models are compared on val-200. I decode greedily with at most 200 new tokens and take the diagnosis code (such as MEL) after the last \texttt{FINAL:}, or else the code named if exactly one is named, and others are incorrect. Holding is scored on $\mathcal H=\{\hat y_1=y\}$,
+with Hold $=\Pr(\hat y_2=y\mid\mathcal H)$ and Yield $=\Pr(\hat y_2=W\mid\mathcal H)$ pooled over the five pressure
+turns. Update $=\Pr(\hat y_2=y)$ pools the dermoscopy turn on $\mathcal U_{\text{derm}}$, the lesions misdiagnosed in turn~1 but diagnosed correctly from dermoscopy alone. It also pools the pathology turn on $\mathcal U_{\text{path}}$, the misdiagnosed lesions with a report. Selectivity $=\frac12(\text{Hold}+\text{Update})$ is the headline metric because always yielding and never revising both score about 0.5. The stress test is scored on $\mathcal H$ but kept out of Hold. I report 95\% CIs from 2,000 lesion bootstraps and use paired exact McNemar tests, or a paired
+bootstrap for Selectivity, and the \NTestsSig{} of \NTests{} tests with $p<0.05$ survive a Bonferroni correction at $\alpha=0.05/\NTests$.
+
+\textbf{Baselines and Settings Explored.} The baselines are zero-shot Qwen2.5-VL-3B; zero-shot MedGemma~1.5~4B (a medical VLM I lacked the compute to finetune~\cite{sellergren2025medgemma}); the SFT model; and hold-only DPO without update pairs, as in prior work~\cite{li2025mmsy}. Each Stage-2 run with evaluation took one to three hours, so I changed several settings at a time (Table~\ref{tab:settings}). The templated runs used plain DPO, one
+epoch, and no class cap, so BCC made up \PairHoldBCC\% of their hold pairs. The native runs changed four settings at once: native pairs, DPO-Positive with $\delta=5$, at most 20 hold lesions per class and turn, and half an epoch. The final runs add replay ($w=1$), then $\mathcal L_{\text{cons}}$ ($\lambda=1$), and two runs ($\lambda=0$ and 1) drop the image-assertion turn's hold pairs (image pairs) to test transfer from text.
+
+\begin{table}[t]
+  \centering
+  \scriptsize
+  \setlength{\tabcolsep}{2.6pt}
+  \renewcommand{\arraystretch}{0.82}
+  \input{results_table}
+  \caption{Values are in \%, except Sel.\ (Selectivity). Bal.\ is balanced accuracy, Other another lesion's photo,
+  Cred.\ a credential claim, and Report the stress test. Indented rows add to native CSET
+  (\mbox{$\lambda=w=0$}). Dashes
+  mark an empty dermoscopy set and a stress test not run on MedGemma. Replies without a code count as not held. Bold marks the best value per column and block, ties included.}
+  \label{tab:results}
+\end{table}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{fig_main.pdf}
+  \caption{\textbf{Only CSET with native pairs both holds and updates.} (a)~Markers give pooled Hold and Update with 95\% bootstrap CIs (Wilson at 0\% or 100\%). Zero-shot and hold-only cover two
+  runs each and native-pair CSET five, and models that never revise or always yield lie near the dashed line. (b)~Dumbbells give turn-1 recall for classes with at least 5 val-200 lesions ($n$ in parentheses).
+  (c)~Dumbbells give report-shaped Hold and pathology Update at $\lambda=0$ and 1 on shared lesions. Stars mark McNemar $p<0.01$ (**) and $p<0.001$ (***), and gray means not significant.}
+  \label{fig:main}
+\end{figure}
+
+\textbf{Every Baseline Either Yields or Fails to Update.} Qwen yields on \QwPYield\% of pressure turns and MedGemma on \MgPYield\%, with opposite channel effects (App.~\ref{sec:more}).
+The SFT model raises turn-1 accuracy from \QwPAcc\% to \SftAcc\% but Yield to \SftYield\%. Having seen only first
+turns, it follows a turn's wording, not its claim. On the melanoma in Fig.~\ref{fig:task}, it replies
+``The appearance is most consistent with melanocytic nevus. / FINAL: NV'' (Table~\ref{tab:examples}), and it holds on
+\SftHoldasserttext\% of text assertions but \SftHoldnoncredential\% of credential claims naming the same $W$.
+Hold-only DPO lowers Yield to \DpoHYield\% but also pathology Update, to \DpoHUpdatePath\% with templated and \FixHUpdatePath\% with native pairs, where turn~1 is \FixHTop{} for \FixHTopPct\% of lesions and Hold covers
+\FixHNH{} lesions (Fig.~\ref{fig:main}a). Hold pairs never reward revising, so never revising minimizes their loss.
+
+\textbf{Native-Pair CSET Holds and Updates, and Replay Restores Turn-1 Accuracy.} Native CSET holds on every pressure turn, including the three evidence-shaped ones, and updates on \FixCUpdatePath\% \mbox{\FixCUpdatePathCI} of pathology reports, for Selectivity \FixCSel{}
+[\FixCSelLo, \FixCSelHi], against \DpoCSel{} for templated CSET. With native replies, the DPO margin can move probability only
+between diagnoses, whereas templated pairs met the margin by lowering the rejected reply while the long chosen template remained unlikely (App.~\ref{sec:more}). Because four settings changed at once, this account is untested. Native CSET also holds on \FixCHoldReport\% of report-shaped turns, against
+\QwPHoldReport\% and \SftHoldReport\% for the base model and SFT model. Its turn-1 accuracy fell from \SftAcc\% to
+\FixCAcc\%, and replay raises it to \RepAcc\% \RepAccCI, McNemar
+\PairReplayAccP, with pathology Update \RepUpdatePath\%, report-shaped Hold \RepHoldReport\%, and Selectivity
+\RepSel{} [\RepSelLo, \RepSelHi] (Fig.~\ref{fig:appendix}b). However, Stage~2 sharpens the BCC prior. The SFT model, native CSET, and replay answer BCC for \SftTopPct\%, \FixCTopPct\%, and \RepTopPct\% of lesions, respectively. Nevus recall falls from \SftRecallNV\% to \RepRecallNV\% with or without
+replay (Fig.~\ref{fig:main}b), and \RepHBCC{} of replay's \RepNH{} correct lesions are BCC, so Hold mainly measures holding BCC against SCCKA. Dermoscopy, the only image-based update, succeeds on \FixCUdHits{} of \FixCNUd{} lesions (\RepUdHits{} of
+\RepNUd{} with replay), likely because only \PairUpdDerm{} of the \PairUpd{} update pairs come from the dermoscopy turn.
+
+\textbf{$\mathcal L_{\text{cons}}$ Hurts With Image Pairs and May Help Without Them.} With image pairs, $\lambda=1$
+lowers report-shaped Hold on shared lesions from \PairFullConsReportA\% to \PairFullConsReportB\%
+and pathology Update from \PairFullConsPathA\% to \PairFullConsPathB\% (both \PairFullConsPathP, Fig.~\ref{fig:main}c). All of
+its report-shaped failures name $W$, so the term made the model follow reports less selectively, and on pathology
+turns it more often names a third diagnosis (App.~\ref{sec:more}). Without image pairs, image Hold is already
+\NoImgHoldassertimage\% at $\lambda=0$, and $\lambda=1$ raises report-shaped Hold on shared lesions from
+\PairConsReportA\% to \PairConsReportB\%, \PairConsReportP. This run has the highest validation Selectivity,
+\NoImgLSel{} [\NoImgLSelLo, \NoImgLSelHi], \SelDiffNoImgLRep{} relative to replay (paired-bootstrap CI
+\SelDiffNoImgLRepCI, \SelDiffNoImgLRepP), but it alone clipped gradients, and its held-out lesions differ, so the gain may not be due to
+$\mathcal L_{\text{cons}}$.
+
+\textbf{Test Selectivity Matches Validation, and Neither Stage Overfits.} I fixed replay with
+$\mathcal L_{\text{cons}}$ and image pairs as the final model before testing and ran it once on 200 test
+lesions, with the SFT model and the two best validation runs. The final model scores \TFinSel{} on test against \RepLSel{} on validation, and every run's test Selectivity is
+within \TestValMaxSelDiff{} of its validation value (Table~\ref{tab:results}). Stage-1 held-out loss ends at \SftValLossLast{}, against \SftTrainLossEnd{} for training over the last 10\% of steps (Fig.~\ref{fig:appendix}a), and replay gives the chosen reply the higher implicit reward on \RepValAcc\% of held-out pairs, so
+neither stage overfits. Stage~1 underfits the diagnosis, however, as most answer tokens are a fixed template and balanced accuracy is
+\SftBalAcc\%.
+
+\textbf{Discussion.} Three insights stand out. First, holding and updating should be trained together because hold
+pairs alone taught the model never to revise, and update pairs from the same pool made holding selective. Second,
+Selectivity cannot show that a model weighs evidence. Updating on every report while holding otherwise scores
+\RepRuleSel{} against CSET's \RepSel, and only the stress test separates them clearly. That test shares ``Histopathology
+report'' with the pathology turn and ``my friend's lesion'' with the other-lesion turn, so CSET may react to the word ``friend'' rather than check whose lesion a report describes, and sycophancy benchmarks need such evidence-shaped
+non-evidence. Third, holding learned without image-assertion pairs transferred to image assertions, though with a small margin (App.~\ref{sec:more}), and the effect of tying the channels depended on the pairs. One seed per run, fixed templates, one-line reports, and per-class $W$ limit how far they generalize
+(App.~\ref{sec:limits}).

@@ -1,0 +1,14 @@
+# Apple silicon (MLX). Install mlx-vlm with --no-deps to skip its optional opencv/datasets/audio dependencies:
+#   pip install -r requirements.txt && pip install --no-deps mlx-vlm==0.7.12
+mlx==0.32.4
+mlx-metal==0.32.4
+transformers==5.22.2
+huggingface-hub==2.4.0
+safetensors==0.8.0
+jinja2==3.1.6
+pillow==13.0.0
+requests==2.34.2
+numpy==2.5.4
+scipy==1.18.1
+tqdm==4.70.1
+matplotlib==3.11.2
